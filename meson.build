@@ -2,7 +2,7 @@ project(
     'raygine',
     'cpp',
     default_options: [ 'cpp_std=c++11', 'default_library=static' ],
-    version: 'v1.3[2.0]'
+    version: 'v0.1'
 )
 
 include = include_directories([ 'include', 'include/pch' ])
